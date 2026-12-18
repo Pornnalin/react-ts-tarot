@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx eslint:*)",
+      "Read(//Users/maisang/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.5.0/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python3 skills/ui-ux-pro-max/scripts/search.py \"mysterious tarot mystical dark ethereal\" --design-system -p \"Tarot Reading App\")",
+      "Bash(python3 /Users/maisang/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.5.0/src/ui-ux-pro-max/scripts/search.py \"dark purple ethereal\" --domain color)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:5174)",
+      "Bash(python3 scripts/search.py \"mystical tarot dark navigation animated\" --design-system -p \"TarotWhisper\")"
+    ]
+  }
+}
